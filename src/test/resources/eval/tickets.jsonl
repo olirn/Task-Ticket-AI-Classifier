@@ -1,0 +1,20 @@
+{"id":"b1","topic":"billing","text":"You charged my credit card two times for the annual plan on June 3. Please reverse one."}
+{"id":"b2","topic":"billing","text":"How do I switch the card on file to my company Amex?"}
+{"id":"b3","topic":"billing","text":"I cancelled my subscription last week but was still charged today. I want a refund."}
+{"id":"b4","topic":"billing","text":"Our finance team needs the invoices for Q1 addressed to Acme GmbH instead of my name."}
+{"id":"b5","topic":"billing","text":"My payment keeps getting declined although the bank says the card is fine. My plan expires tomorrow."}
+{"id":"a1","topic":"account_access","text":"I forgot my password and the reset email never arrives."}
+{"id":"a2","topic":"account_access","text":"Got a new phone and lost my authenticator app, now I can't get past the 2FA screen."}
+{"id":"a3","topic":"account_access","text":"My account says it is locked after too many attempts. How long until I can log in again?"}
+{"id":"a4","topic":"account_access","text":"Single sign-on through Okta redirects me back to the login page in a loop."}
+{"id":"a5","topic":"account_access","text":"I need to change the email I use to log in because I left my old job and lost that mailbox."}
+{"id":"t1","topic":"technical_issue","text":"The mobile app crashes every time I open the reports tab."}
+{"id":"t2","topic":"technical_issue","text":"CSV export has been stuck at 0% for an hour."}
+{"id":"t3","topic":"technical_issue","text":"Your API returns 503 for all POST /orders calls since 9am UTC."}
+{"id":"t4","topic":"technical_issue","text":"Pages take 30+ seconds to load today, everything is extremely slow."}
+{"id":"t5","topic":"technical_issue","text":"Calendar events are no longer syncing to Google Calendar after I connected it."}
+{"id":"n1","topic":"needs_review","text":"Are you hiring backend developers in Berlin?"}
+{"id":"n2","topic":"needs_review","text":"Something is wrong with my account."}
+{"id":"n3","topic":"needs_review","text":"Please delete all personal data you hold about me under GDPR."}
+{"id":"n4","topic":"needs_review","text":"Two questions: why did my bill go up this month, and why can't I log in from my laptop?"}
+{"id":"n5","topic":"needs_review","text":"Just wanted to say the new design looks great, keep it up!"}
